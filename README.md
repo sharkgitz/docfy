@@ -15,6 +15,7 @@ JSON-based API for easy integration with frontend apps
 Custom Document Retrieval using LangChain's RetrievalQA pipeline
 
 🛠️ Tech Stack
+
 Backend: FastAPI
 
 Vector Store: FAISS
